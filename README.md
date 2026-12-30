@@ -2,6 +2,8 @@
 
 Reads one small-business home page and says, in plain words, what's worth fixing.
 
+![sitecheck reading example.com and listing what is fine and what to fix](img/demo.gif)
+
 ## Use it
 
 Needs Python 3.10 or newer. Nothing to install.
