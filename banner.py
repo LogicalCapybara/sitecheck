@@ -140,7 +140,7 @@ class _Intro:
             self.write(self.paint(letter, CREAM, bold=True))
             self.wait(TITLE * 0.5 / len(name))
         self.write("\n")
-        for text, rgb in ((tool, GOLD), ("", DIM), (f"{mark} 2026 James Stewart (LogicalCapybara). All rights reserved.", DIM),
+        for text, rgb in ((tool, GOLD), ("", DIM), (f"{mark} 2026 James Stewart. All rights reserved.", DIM),
                           ("jamesstewartdev.github.io", DIM)):
             self.write(self.paint(text.center(WIDTH).rstrip(), rgb) + "\n")
             self.wait(TITLE * 0.05)
