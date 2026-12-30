@@ -1,4 +1,4 @@
-"""The intro shown when a tool starts in a terminal. Copyright (c) 2026 James Stewart (DevSlade).
+"""The intro shown when a tool starts in a terminal. Copyright (c) 2026 James Stewart (LogicalCapybara).
 
 The capybara is drawn line by line in sunset colors, a gleam of light crosses it, then the title card appears.
 On Windows, any key skips to the end. NO_BANNER=1 turns it off, and NO_COLOR=1 keeps it plain.
@@ -140,7 +140,7 @@ class _Intro:
             self.write(self.paint(letter, CREAM, bold=True))
             self.wait(TITLE * 0.5 / len(name))
         self.write("\n")
-        for text, rgb in ((tool, GOLD), ("", DIM), (f"{mark} 2026 James Stewart (DevSlade). All rights reserved.", DIM),
+        for text, rgb in ((tool, GOLD), ("", DIM), (f"{mark} 2026 James Stewart (LogicalCapybara). All rights reserved.", DIM),
                           ("jamesstewartdev.github.io", DIM)):
             self.write(self.paint(text.center(WIDTH).rstrip(), rgb) + "\n")
             self.wait(TITLE * 0.05)
